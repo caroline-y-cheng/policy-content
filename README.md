@@ -59,3 +59,5 @@ All three networks have the same 53 nodes (36 state workplace laws and 17 versio
     `python analyze_networks/regression.py`
     - Input: `networks/{reuse,bert,llm}/scores_*.csv`, `networks/{reuse,bert,llm}/edges_*.csv`, `data/features/features.csv`, `data/states/state_texts.csv`, `analyze_networks/results/credit_split.csv`
     - Output: `analyze_networks/regression/` (`pairs.csv`, `pairs_coefficients.csv`, `anrf_coefficients.csv`)
+
+The state texts, model ordinances, and text reuse, BERT, and LLM network edges for this project are available [here](https://drive.google.com/drive/folders/1pu4dPxxHPpHY0htUUUZ8206xc7TLjEq-?usp=sharing).
